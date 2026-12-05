@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-veribulk",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/blureshot/n8n-nodes-veribulk#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/blureshot/n8n-nodes-veribulk#operations"
+			}
+		]
+	}
+}
